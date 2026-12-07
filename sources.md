@@ -98,9 +98,10 @@ addresses after redirects.
 
 - https://github.com/lorenzespinosa/n8n-lint
   The linter behind every "Caught by lint" line. Rule ids and thresholds cited
-  in entries (BP-02, BP-04, BP-05, BP-06) refer to the rule catalog as of
-  version 1.3.0; the README rule table is the authoritative list. Entries marked
-  "Caught by lint: none" mean no rule in that version covers the pattern.
+  in entries (SEC-01, SEC-04, SEC-05, BP-02, BP-04, BP-05, BP-06) refer to the
+  rule catalog as of version 3.0.0; the README rule table is the authoritative
+  list. Entries marked "Caught by lint: none" mean no rule in that version
+  covers the pattern.
 
 ## Consulted but not cited
 

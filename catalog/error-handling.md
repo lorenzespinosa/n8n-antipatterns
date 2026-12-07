@@ -27,7 +27,7 @@ Recurring mistakes in how n8n workflows fail, retry, and alert.
 
 **Fix:** After each HTTP Request, add an IF or Filter node that checks the status field in the response body. Route failures to a Stop And Error node or an alert. If you set On Error to continue using the error output, connect that output to a branch that inspects it. Assert one expected outcome after every important step so a wrong result fails on purpose.
 
-**Caught by lint:** `BP-05` (flags HTTP Request nodes with neither continueOnFail nor an error workflow; it cannot see body checks)
+**Caught by lint:** `BP-05` (flags HTTP Request nodes that have no error handling setting and no error workflow; it cannot see body checks)
 
 **Sources:**
 - https://community.n8n.io/t/the-silent-failure-when-your-n8n-workflow-succeeds-but-does-nothing/307116
