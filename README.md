@@ -2,17 +2,15 @@
 
 [![CI](https://github.com/lorenzespinosa/n8n-antipatterns/actions/workflows/ci.yml/badge.svg)](https://github.com/lorenzespinosa/n8n-antipatterns/actions/workflows/ci.yml)
 
-**A cited catalog of recurring n8n workflow mistakes: the symptom, why it hurts, the fix, and which n8n-lint rule catches it, if any.**
+A scheduled workflow stops running. Nobody gets a failure alert because there was no run to report. The [first error handling example](catalog/error-handling.md#err-1-no-error-workflow-set) explains why a separate check for missed runs matters.
 
-**Why it exists:** most n8n failures are quiet. A run stays green while items vanish, a retry pays twice, or a webhook sits open to anyone. These patterns repeat across teams, so a short checklist with real sources helps a reviewer find them before production does.
-
-Every entry cites public sources that were fetched and checked while building the catalog. The value is real sources and honest fixes, not volume. 30 entries, 7 categories, 40 cited sources.
+Use this catalog when reviewing an n8n workflow. Each entry describes what you might notice, how to address it and where to check the source. Some checks can run in n8n-lint. Others need someone who knows the process.
 
 ## Quick start
 
 Read it in the browser: start with [Error handling](catalog/error-handling.md), then walk the other categories below.
 
-To use it offline and check every link (needs git and zsh, which ships with macOS):
+To check link formatting and local targets offline (needs git and zsh, which ships with macOS):
 
 ```sh
 git clone https://github.com/lorenzespinosa/n8n-antipatterns.git
@@ -20,11 +18,7 @@ cd n8n-antipatterns
 zsh scripts/check-links.zsh
 ```
 
-Sample output (real run):
-
-```
-OK: 104 unique URLs and 10 relative links checked, no problems
-```
+The script checks URL formatting and whether relative links point to local files. It does not visit external sites.
 
 ## Use it as a review checklist
 
