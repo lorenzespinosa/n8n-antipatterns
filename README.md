@@ -20,6 +20,19 @@ zsh scripts/check-links.zsh
 
 The script checks URL formatting and whether relative links point to local files. It does not visit external sites.
 
+## Find an entry offline
+
+From the repository root, search by symptom or entry ID with Python 3 (no packages needed):
+
+```sh
+python3 scripts/find-pattern.py "duplicate records"
+python3 scripts/find-pattern.py ERR-4 --show-fix
+```
+
+Both commands point to `ERR-4`. Add `--show-fix` to read the suggested fix in the terminal. For duplicate records, check whether a retry uses the same order ID or creates a fresh key on every attempt.
+
+The search prints the file, line number and heading. It ignores case, treats multiple words as a phrase and skips source lists. No match exits `1`. A missing or blank query exits `2`.
+
 ## Use it as a review checklist
 
 1. Copy the category lists below into your pull request template or
