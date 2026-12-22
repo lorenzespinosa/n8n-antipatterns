@@ -129,8 +129,8 @@ Part of a small set of n8n tools by the same author:
 
 ## Support and contact
 
-Built and maintained by Lorenz Leslie Espinosa, IT systems and automation
-consultant. For a review of your workflows against this catalog, help fixing
+Built and maintained by Lorenz Leslie Espinosa, AI automation engineer.
+For a review of your workflows against this catalog, help fixing
 what it finds, or ongoing support, visit
 [lorenzespinosa.com](https://lorenzespinosa.com). Please leave client names
 and confidential details out of a first message.
